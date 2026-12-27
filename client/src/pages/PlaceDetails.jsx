@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import PopularityPanel from "../components/PopularityPanel";
+import SaveButton from "../components/SaveButton";
+import StayNearby from "../components/StayNearby";
+import { API_URL, trackEvent } from "../lib/api";
 
 const travelOrigins = [
     {
@@ -36,6 +40,8 @@ function PlaceDetails() {
     const [place, setPlace] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
+    const [statsState, setStatsState] = useState({ slug: null, data: null });
+    const stats = statsState.slug === slug ? statsState.data : null;
 
     useEffect(() => {
         const controller = new AbortController();
@@ -59,6 +65,20 @@ function PlaceDetails() {
             .finally(() => {
                 if (!controller.signal.aborted) setLoading(false);
             });
+
+        return () => controller.abort();
+    }, [slug]);
+
+    // Count this visit, then load the popularity stats for this place.
+    // Stats are optional: if they fail to load, the rest of the page is unaffected.
+    useEffect(() => {
+        const controller = new AbortController();
+        trackEvent(slug, "view");
+
+        fetch(`${API_URL}/api/stats/places/${encodeURIComponent(slug)}`, { signal: controller.signal })
+            .then((response) => (response.ok ? response.json() : null))
+            .then((data) => setStatsState({ slug, data }))
+            .catch(() => {});
 
         return () => controller.abort();
     }, [slug]);
@@ -93,6 +113,7 @@ function PlaceDetails() {
                             <a href={getPlaceMapUrl(place)} target="_blank" rel="noreferrer" className="details-button">
                                 Open location in Google Maps ↗
                             </a>
+                            <SaveButton slug={place.slug} name={place.name} variant="full" />
                         </div>
                     </div>
                     <div className="place-hero-image">
@@ -106,6 +127,8 @@ function PlaceDetails() {
                         )}
                     </div>
                 </section>
+
+                <PopularityPanel stats={stats} />
 
                 <section className="travel-section">
                     <div className="section-heading-row">
@@ -130,7 +153,7 @@ function PlaceDetails() {
                                         <span>Estimated driving time</span>
                                         <strong>{formatDuration(route?.durationMinutes)}</strong>
                                     </div>
-                                    <a href={getDirectionsUrl(origin.address, place)} target="_blank" rel="noreferrer" className="route-link">
+                                    <a href={getDirectionsUrl(origin.address, place)} target="_blank" rel="noreferrer" className="route-link" onClick={() => trackEvent(place.slug, "directions")}>
                                         Get directions ↗
                                     </a>
                                 </article>
@@ -155,6 +178,8 @@ function PlaceDetails() {
                         <a href={getPlaceMapUrl(place)} target="_blank" rel="noreferrer" className="details-button">Open in Google Maps ↗</a>
                     </article>
                 </section>
+
+                <StayNearby place={place} onStayClick={() => trackEvent(place.slug, "stay")} />
 
                 <footer className="place-footer">
                     <strong>NASHIK EXPLORER</strong>

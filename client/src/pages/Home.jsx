@@ -1,12 +1,16 @@
 
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import InfoStrip from "../components/InfoStrip";
 import PlaceCard from "../components/PlaceCard";
+import TrendingSection from "../components/TrendingSection";
+import usePopularity from "../hooks/usePopularity";
 
 function Home() {
     const [places, setPlaces] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
+    const popularity = usePopularity();
 
     useEffect(() => {
         fetch(`${import.meta.env.VITE_API_URL}/api/places`)
@@ -49,12 +53,20 @@ function Home() {
                 </Link>
             </section>
 
+            <InfoStrip placeCount={places.length} />
+
+            <TrendingSection
+                trending={popularity.trending}
+                mostPopular={popularity.mostPopular}
+                meta={popularity.meta}
+            />
+
             <section className="featured-places">
                 <h2>Featured Places</h2>
 
                 <div className="places-grid">
                     {places.map((place) => (
-                        <PlaceCard key={place._id} place={place} />
+                        <PlaceCard key={place._id} place={place} stats={popularity.bySlug[place.slug]} />
                     ))}
                 </div>
             </section>

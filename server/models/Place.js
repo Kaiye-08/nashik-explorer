@@ -91,6 +91,19 @@ const placeSchema = new mongoose.Schema(
             type: String
         },
 
+        // Filled by `npm run sync:google` (see scripts/syncGoogle.js)
+        googleRating: {
+            type: Number
+        },
+
+        googleReviewCount: {
+            type: Number
+        },
+
+        googleSyncedAt: {
+            type: Date
+        },
+
         featured: {
             type: Boolean,
             default: false

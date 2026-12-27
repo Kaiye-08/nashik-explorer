@@ -9,7 +9,7 @@ const places = [
         name: "Panchavati", slug: "panchavati", category: "Religious",
         description: "A historic and sacred neighbourhood on the Godavari's banks, home to many of Nashik's best-known temples and pilgrimage sites.",
         shortDescription: "Historic pilgrimage neighbourhood by the Godavari",
-        address: "Panchavati, Nashik, Maharashtra, India", location: { latitude: 19.9505637, longitude: 73.0939789 },
+        address: "Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.0066, longitude: 73.7906 },
         distancesFromOrigins: { cbs: { distanceKm: 3, durationMinutes: 15 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "Cooler weather is generally more comfortable for walking between temples. Festival days can be crowded.", entryFee: "Generally free; individual attractions may differ", images: ["/images/panchavati.jpg"], googlePlaceId: "", featured: true
     },
@@ -25,7 +25,7 @@ const places = [
         name: "Kalaram Temple", slug: "kalaram-temple", category: "Religious",
         description: "A prominent temple in Panchavati dedicated to Lord Rama, noted for its dark-stone architecture and important place in Nashik's religious history.",
         shortDescription: "Historic Lord Rama temple in Panchavati",
-        address: "Kalaram Temple, Panchavati, Nashik, Maharashtra, India", location: { latitude: 19.9505637, longitude: 73.0939789 },
+        address: "Kalaram Temple, Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.0067, longitude: 73.792 },
         distancesFromOrigins: { cbs: { distanceKm: 3, durationMinutes: 15 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "Pleasant weather helps with exploring the temple and nearby heritage sites. Expect larger crowds during festivals.", entryFee: "Generally free; verify locally", images: ["/images/kalaram-temple.jpg"], googlePlaceId: "", featured: true
     },
@@ -33,7 +33,7 @@ const places = [
         name: "Trimbakeshwar Temple", slug: "trimbakeshwar-temple", category: "Religious",
         description: "A revered Shiva temple near Brahmagiri Hill and one of India's twelve Jyotirlingas, making it a major pilgrimage destination.",
         shortDescription: "One of India's twelve Jyotirlinga temples",
-        address: "Trimbakeshwar Temple, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.9505637, longitude: 73.0939789 },
+        address: "Trimbakeshwar Temple, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.93222, longitude: 73.53083 },
         distancesFromOrigins: { cbs: { distanceKm: 30, durationMinutes: 45 }, airport: { distanceKm: 55, durationMinutes: 80 }, railwayStation: { distanceKm: 40, durationMinutes: 60 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "Cooler weather is generally more comfortable for the pilgrimage. Monsoon weather can affect nearby hill routes, and festival days can be very busy.", entryFee: "Temple entry generally free; special rituals may cost extra", images: ["/images/trimbakeshwar-temple.jpg"], googlePlaceId: "", featured: true
     },
@@ -41,7 +41,7 @@ const places = [
         name: "Kushavart Tirtha", slug: "kushavart-tirtha", category: "Religious",
         description: "A historic sacred water tank in Trimbak, about 300–400 metres from Trimbakeshwar Temple and associated with the Godavari's sacred traditions.",
         shortDescription: "Sacred historic tank in Trimbak",
-        address: "Kushavart Tirtha, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.9505637, longitude: 73.0939789 },
+        address: "Kushavart Tirtha, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.933, longitude: 73.5311 },
         distancesFromOrigins: { cbs: { distanceKm: 30, durationMinutes: 50 }, airport: { distanceKm: 55, durationMinutes: 80 }, railwayStation: { distanceKm: 40, durationMinutes: 60 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler season is more comfortable for visiting Trimbak and its temple precincts.", entryFee: "Generally free; verify locally", images: ["/images/kushavart-tirtha.jpg"], googlePlaceId: "", featured: false
     },
@@ -49,7 +49,7 @@ const places = [
         name: "Muktidham Temple", slug: "muktidham-temple", category: "Religious",
         description: "A white-marble temple complex near Nashik Road Railway Station, known for its replicas of important Hindu shrines and pilgrimage significance.",
         shortDescription: "White-marble temple complex near Nashik Road",
-        address: "Muktidham Temple, Nashik Road, Nashik, Maharashtra, India", location: { latitude: 19.0827728, longitude: 73.7870175 },
+        address: "Muktidham Temple, Nashik Road, Nashik, Maharashtra, India", location: { latitude: 19.9473, longitude: 73.8352 },
         distancesFromOrigins: { cbs: { distanceKm: 8, durationMinutes: 20 }, airport: { distanceKm: 21, durationMinutes: 40 }, railwayStation: { distanceKm: 1.5, durationMinutes: 10 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler months are generally comfortable for visiting the temple complex.", entryFee: "Generally free; verify locally", images: ["/images/muktidham-temple.jpg"], googlePlaceId: "", featured: false
     },
@@ -108,14 +108,6 @@ const places = [
         address: "Sarkar Wada, old city, Nashik, Maharashtra, India", location: { latitude: 20.0055025, longitude: 73.785788 },
         distancesFromOrigins: { cbs: { distanceKm: 2, durationMinutes: 10 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "Cooler weather is better for exploring old-city streets on foot. Confirm public access before visiting.", entryFee: "Verify access and any fee locally", images: ["/images/sarkar-wada.jpg"], googlePlaceId: "", featured: false
-    },
-    {
-        name: "Dudhsagar Waterfall", slug: "dudhsagar-waterfall", category: "Nature",
-        description: "A small seasonal cascade near Someshwar Temple on the Godavari, named for its milky-white appearance when flowing well.",
-        shortDescription: "Milky cascade near Someshwar Temple",
-        address: "Dudhsagar Waterfall, near Someshwar Temple, Nashik, Maharashtra, India", location: { latitude: 15.3144375, longitude: 74.3095437 },
-        distancesFromOrigins: { cbs: { distanceKm: 8, durationMinutes: 20 }, airport: { distanceKm: 28, durationMinutes: 45 }, railwayStation: { distanceKm: 15, durationMinutes: 30 } },
-        bestTimeToVisit: "June to September", bestTimeToVisitReason: "Monsoon rains usually strengthen the cascade. Avoid slippery rocks and dangerous water conditions.", entryFee: "Verify locally", images: ["/images/dudhsagar-waterfall.jpg"], googlePlaceId: "", featured: false
     },
     {
         name: "Someshwar Waterfall", slug: "someshwar-waterfall", category: "Nature",
@@ -233,7 +225,7 @@ const places = [
         name: "Tapovan", slug: "tapovan", category: "Religious",
         description: "A religious and riverside area in Panchavati connected with local Ramayana traditions and several shrines.",
         shortDescription: "Riverside pilgrimage area in Panchavati",
-        address: "Tapovan, Panchavati, Nashik, Maharashtra, India", location: { latitude: 30.9115936, longitude: 79.0721116 },
+        address: "Tapovan, Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.013, longitude: 73.8 },
         distancesFromOrigins: { cbs: { distanceKm: 4.5, durationMinutes: 18 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler season is generally comfortable for exploring the area. Follow local guidance around riverbanks.", entryFee: "Generally free; individual sites may differ", images: ["/images/tapovan.jpg"], googlePlaceId: "", featured: false
     },

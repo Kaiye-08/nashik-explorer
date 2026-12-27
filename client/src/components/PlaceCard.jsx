@@ -1,7 +1,9 @@
 
 import { Link } from "react-router-dom";
+import PopularityMeta from "./PopularityMeta";
+import SaveButton from "./SaveButton";
 
-function PlaceCard({ place }) {
+function PlaceCard({ place, stats }) {
     const origins = [
         { key: "cbs", label: "CBS Nashik" },
         { key: "airport", label: "Nashik Airport" },
@@ -13,25 +15,29 @@ function PlaceCard({ place }) {
 
     return (
         <article className="place-card">
-            <Link
-                to={`/places/${place.slug}`}
-                className="place-card-image-link"
-                aria-label={`Explore ${place.name}`}
-            >
-                {place.images?.length > 0 ? (
-                    <img
-                        className="place-card-image"
-                        src={place.images[0]}
-                        alt={place.name}
-                        loading="lazy"
-                    />
-                ) : (
-                    <div className="place-card-placeholder">
-                        <span aria-hidden="true">◈</span>
-                        <p>DISCOVER NASHIK</p>
-                    </div>
-                )}
-            </Link>
+            <div className="place-card-media">
+                <Link
+                    to={`/places/${place.slug}`}
+                    className="place-card-image-link"
+                    aria-label={`Explore ${place.name}`}
+                >
+                    {place.images?.length > 0 ? (
+                        <img
+                            className="place-card-image"
+                            src={place.images[0]}
+                            alt={place.name}
+                            loading="lazy"
+                        />
+                    ) : (
+                        <div className="place-card-placeholder">
+                            <span aria-hidden="true">◈</span>
+                            <p>DISCOVER NASHIK</p>
+                        </div>
+                    )}
+                </Link>
+
+                <SaveButton slug={place.slug} name={place.name} />
+            </div>
 
             <div className="place-card-content">
                 <span className="place-card-category">
@@ -43,6 +49,8 @@ function PlaceCard({ place }) {
                 <p className="place-card-description">
                     {place.shortDescription}
                 </p>
+
+                <PopularityMeta stats={stats} />
 
                 <div className="place-card-travel">
                     <h4>Getting here</h4>

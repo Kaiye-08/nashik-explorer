@@ -1,0 +1,172 @@
+{
+  "_how_to_fill_this_in": [
+    "For each place, search its name + Nashik on Google Maps.",
+    "Type the star rating (e.g. 4.6) and the number of reviews (e.g. 12345) in place of null.",
+    "Leave null for any place you could not find. Those are simply skipped.",
+    "Update asOf to today and re-run: npm run apply:ratings   (use -- --dry-run to preview first)",
+    "Refresh these numbers every month or two so they do not go stale."
+  ],
+  "asOf": "2026-12-17",
+  "ratings": {
+    "panchavati": {
+      "name": "Panchavati",
+      "rating": null,
+      "reviews": null
+    },
+    "ramkund": {
+      "name": "Ramkund",
+      "rating": null,
+      "reviews": null
+    },
+    "kalaram-temple": {
+      "name": "Kalaram Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "trimbakeshwar-temple": {
+      "name": "Trimbakeshwar Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "kushavart-tirtha": {
+      "name": "Kushavart Tirtha",
+      "rating": null,
+      "reviews": null
+    },
+    "muktidham-temple": {
+      "name": "Muktidham Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "someshwar-temple": {
+      "name": "Someshwar Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "navshya-ganpati-temple": {
+      "name": "Navshya Ganpati Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "pandav-leni-caves": {
+      "name": "Pandav Leni Caves",
+      "rating": null,
+      "reviews": null
+    },
+    "dadasaheb-phalke-smarak": {
+      "name": "Dadasaheb Phalke Smarak",
+      "rating": null,
+      "reviews": null
+    },
+    "coin-museum": {
+      "name": "Coin Museum",
+      "rating": null,
+      "reviews": null
+    },
+    "gargoti-museum": {
+      "name": "Gargoti Museum",
+      "rating": null,
+      "reviews": null
+    },
+    "sarkar-wada": {
+      "name": "Sarkar Wada",
+      "rating": null,
+      "reviews": null
+    },
+    "someshwar-waterfall": {
+      "name": "Someshwar Waterfall",
+      "rating": null,
+      "reviews": null
+    },
+    "dugarwadi-waterfall": {
+      "name": "Dugarwadi Waterfall",
+      "rating": null,
+      "reviews": null
+    },
+    "mahiravani-waterfall": {
+      "name": "Mahiravani Waterfall",
+      "rating": null,
+      "reviews": null
+    },
+    "pahine-waterfall": {
+      "name": "Pahine Waterfall",
+      "rating": null,
+      "reviews": null
+    },
+    "sula-vineyards": {
+      "name": "Sula Vineyards",
+      "rating": null,
+      "reviews": null
+    },
+    "york-winery": {
+      "name": "York Winery",
+      "rating": null,
+      "reviews": null
+    },
+    "anjaneri-hills": {
+      "name": "Anjaneri Hills",
+      "rating": null,
+      "reviews": null
+    },
+    "harihar-fort": {
+      "name": "Harihar Fort",
+      "rating": null,
+      "reviews": null
+    },
+    "ramshej-fort": {
+      "name": "Ramshej Fort",
+      "rating": null,
+      "reviews": null
+    },
+    "saptashrungi-gad": {
+      "name": "Saptashrungi Gad",
+      "rating": null,
+      "reviews": null
+    },
+    "brahmagiri-hills": {
+      "name": "Brahmagiri Hills",
+      "rating": null,
+      "reviews": null
+    },
+    "sita-gufa": {
+      "name": "Sita Gufa",
+      "rating": null,
+      "reviews": null
+    },
+    "kapaleshwar-mahadev-temple": {
+      "name": "Kapaleshwar Mahadev Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "sundar-narayan-temple": {
+      "name": "Sundar Narayan Temple",
+      "rating": null,
+      "reviews": null
+    },
+    "tapovan": {
+      "name": "Tapovan",
+      "rating": null,
+      "reviews": null
+    },
+    "nandur-madhmeshwar-bird-sanctuary": {
+      "name": "Nandur Madhmeshwar Bird Sanctuary",
+      "rating": null,
+      "reviews": null
+    },
+    "dhodap-fort": {
+      "name": "Dhodap Fort",
+      "rating": null,
+      "reviews": null
+    },
+    "dehergad-fort": {
+      "name": "Dehergad Fort",
+      "rating": null,
+      "reviews": null
+    },
+    "kumar-mangalam-artillery-museum": {
+      "name": "Kumaramangalam Artillery Museum",
+      "rating": null,
+      "reviews": null
+    }
+  }
+}

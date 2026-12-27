@@ -49,6 +49,14 @@ export default function About() {
       </div>
     </section>
 
+    <section className="about-story">
+      <div><p className="explorer-eyebrow">HOW POPULARITY WORKS</p><h2>Honest numbers, light on data.</h2></div>
+      <div className="about-story-copy">
+        <p>Each place gets a popularity score from visitor ratings on Google and from how often people open its page here. It's a guide to what's well loved right now, not an official ranking.</p>
+        <p>To count visits, this site stores a random ID in your browser. It isn't linked to your name, email or location, and visit records are deleted automatically after about 13 months. Your "My Trip" list stays on your own device unless you choose to sign in with Google, which keeps it in your account so it follows you between devices. <Link to="/privacy">Read the full privacy details</Link>.</p>
+      </div>
+    </section>
+
     <section className="about-cta"><p className="explorer-eyebrow">YOUR NASHIK STORY AWAITS</p><h2>Ready to see where the road takes you?</h2>
       <p>Start with a place you've never visited. You might find a new favourite.</p><Link className="about-primary-button" to="/places">Start exploring ↗</Link>
     </section>

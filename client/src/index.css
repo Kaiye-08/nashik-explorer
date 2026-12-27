@@ -2,6 +2,13 @@
   box-sizing: border-box;
 }
 
+:root {
+  /* One side margin and one gap for the whole site, so every page lines up
+     and grows with the window instead of stopping at a fixed width. */
+  --page-gutter: clamp(20px, 3.5vw, 72px);
+  --grid-gap: clamp(16px, 1.8vw, 32px);
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -41,9 +48,12 @@ body {
 }
 
 .featured-places {
-  max-width: 1100px;
-  margin: 50px auto;
-  padding: 0 20px;
+  margin: 50px 0;
+  padding: 0 var(--page-gutter);
+}
+
+.places-page {
+  padding: 30px var(--page-gutter) 50px;
 }
 
 .featured-places h2 {
@@ -51,10 +61,24 @@ body {
   margin-bottom: 25px;
 }
 
+/* 1 / 2 / 3 / 4 columns as the window gets wider. The cards always share the full
+   width, so zooming out stretches them and zooming in squeezes them. */
 .places-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--grid-gap);
+}
+
+@media (min-width: 640px) {
+  .places-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+  .places-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1800px) {
+  .places-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 .place-card {
@@ -72,7 +96,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 18px 40px;
+  padding: 18px var(--page-gutter);
   background: white;
   border-bottom: 1px solid #ddd;
 }
@@ -157,14 +181,13 @@ body {
 
 .place-page {
   min-height: 100vh;
-  padding: 34px 24px 20px;
+  padding: 34px var(--page-gutter) 20px;
   background: #f7f8f5;
   color: #26352d;
 }
 
 .place-container {
-  max-width: 1180px;
-  margin: 0 auto;
+  width: 100%;
 }
 
 .place-breadcrumb {
