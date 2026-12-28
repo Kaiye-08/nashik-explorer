@@ -25,7 +25,8 @@ const places = [
         name: "Kalaram Temple", slug: "kalaram-temple", category: "Religious",
         description: "A prominent temple in Panchavati dedicated to Lord Rama, noted for its dark-stone architecture and important place in Nashik's religious history.",
         shortDescription: "Historic Lord Rama temple in Panchavati",
-        address: "Kalaram Temple, Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.0067, longitude: 73.792 },
+        // Pin updated (was { latitude: 20.0067, longitude: 73.792 }): Wikipedia 20.0069387, 73.795501; two other listings agree within ~10 m.
+        address: "Kalaram Temple, Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.00691, longitude: 73.79555 },
         distancesFromOrigins: { cbs: { distanceKm: 3, durationMinutes: 15 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "Pleasant weather helps with exploring the temple and nearby heritage sites. Expect larger crowds during festivals.", entryFee: "Generally free; verify locally", images: ["/images/kalaram-temple.jpg"], googlePlaceId: "", featured: true
     },
@@ -41,7 +42,8 @@ const places = [
         name: "Kushavart Tirtha", slug: "kushavart-tirtha", category: "Religious",
         description: "A historic sacred water tank in Trimbak, about 300–400 metres from Trimbakeshwar Temple and associated with the Godavari's sacred traditions.",
         shortDescription: "Sacred historic tank in Trimbak",
-        address: "Kushavart Tirtha, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.933, longitude: 73.5311 },
+        // Pin updated (was { latitude: 19.933, longitude: 73.5311 }): Bhakti Bharat 19.932735, 73.527729; sources say it is 400-500 m from the main temple.
+        address: "Kushavart Tirtha, Trimbak, Nashik, Maharashtra, India", location: { latitude: 19.93274, longitude: 73.52773 },
         distancesFromOrigins: { cbs: { distanceKm: 30, durationMinutes: 50 }, airport: { distanceKm: 55, durationMinutes: 80 }, railwayStation: { distanceKm: 40, durationMinutes: 60 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler season is more comfortable for visiting Trimbak and its temple precincts.", entryFee: "Generally free; verify locally", images: ["/images/kushavart-tirtha.jpg"], googlePlaceId: "", featured: false
     },
@@ -49,7 +51,8 @@ const places = [
         name: "Muktidham Temple", slug: "muktidham-temple", category: "Religious",
         description: "A white-marble temple complex near Nashik Road Railway Station, known for its replicas of important Hindu shrines and pilgrimage significance.",
         shortDescription: "White-marble temple complex near Nashik Road",
-        address: "Muktidham Temple, Nashik Road, Nashik, Maharashtra, India", location: { latitude: 19.9473, longitude: 73.8352 },
+        // Pin updated (was { latitude: 19.9473, longitude: 73.8352 }): AroundUs 19.95190, 73.83662; listings put it ~1.4 km from Nasik Road station (this is ~0.8 km straight-line).
+        address: "Muktidham Temple, Nashik Road, Nashik, Maharashtra, India", location: { latitude: 19.9519, longitude: 73.83662 },
         distancesFromOrigins: { cbs: { distanceKm: 8, durationMinutes: 20 }, airport: { distanceKm: 21, durationMinutes: 40 }, railwayStation: { distanceKm: 1.5, durationMinutes: 10 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler months are generally comfortable for visiting the temple complex.", entryFee: "Generally free; verify locally", images: ["/images/muktidham-temple.jpg"], googlePlaceId: "", featured: false
     },
@@ -145,23 +148,26 @@ const places = [
         name: "Sula Vineyards", slug: "sula-vineyards", category: "Wine & Leisure",
         description: "A well-known winery in the Nashik wine region offering vineyard scenery and visitor experiences. Activities and booking requirements vary.",
         shortDescription: "Vineyard destination near Gangapur Dam",
+        // Distance changed (was railwayStation: { distanceKm: 15, durationMinutes: 30 }): Estimate: 1.3x the straight-line distance (the stored figure was shorter than the straight line, which is impossible); minutes at this place's own average speed. Replace with a Google Maps figure if you have one.
         address: "Sula Vineyards, Gangapur-Savargaon Road, Nashik, Maharashtra, India", location: { latitude: 20.00532, longitude: 73.683683 },
-        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 32.4, durationMinutes: 31 }, railwayStation: { distanceKm: 15, durationMinutes: 30 } },
+        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 32.4, durationMinutes: 31 }, railwayStation: { distanceKm: 23, durationMinutes: 35 } },
         bestTimeToVisit: "November to February", bestTimeToVisitReason: "Cooler weather is generally pleasant for the vineyard landscape. Check the venue's current visitor schedule and booking options.", entryFee: "Depends on the experience; verify with the venue", images: ["/images/sula-vineyards.jpg"], googlePlaceId: "", featured: true
     },
     {
         name: "York Winery", slug: "york-winery", category: "Wine & Leisure",
         description: "A winery on Gangapur-Savargaon Road in the Nashik wine region, known for vineyard views and visitor experiences.",
         shortDescription: "Winery overlooking the Nashik countryside",
+        // Distance changed (was railwayStation: { distanceKm: 10.5, durationMinutes: 25 }): Estimate: 1.3x the straight-line distance (the stored figure was shorter than the straight line, which is impossible); minutes at this place's own average speed. Replace with a Google Maps figure if you have one.
         address: "York Winery, Gangapur-Savargaon Road, Gangavhare, Nashik, Maharashtra, India", location: { latitude: 20.011647,longitude: 73.6698208 },
-        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 32, durationMinutes: 50 }, railwayStation: { distanceKm: 10.5, durationMinutes: 25 } },
+        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 32, durationMinutes: 50 }, railwayStation: { distanceKm: 25, durationMinutes: 45 } },
         bestTimeToVisit: "November to February", bestTimeToVisitReason: "The cooler season is generally pleasant for a vineyard visit. Confirm current timings and experiences in advance.", entryFee: "Depends on the experience; verify with the venue", images: ["/images/york-winery.jpg"], googlePlaceId: "", featured: false
     },
     {
         name: "Anjaneri Hills", slug: "anjaneri-hills", category: "Nature",
         description: "A prominent hill and trekking destination between Nashik and Trimbakeshwar, associated with Hanuman and containing historic Jain caves.",
         shortDescription: "Scenic trekking hill between Nashik and Trimbak",
-        address: "Anjaneri Hills, Trimbak Road, Nashik district, Maharashtra, India", location: { latitude: 19.92, longitude: 73.5652364 },
+        // Pin updated (was { latitude: 19.92, longitude: 73.5652364 }): Indiahikes GPS for the trek start / forest office, 19 56'15.0"N 73 34'54.7"E. The old 19.92 pin was rounded.
+        address: "Anjaneri Hills, Trimbak Road, Nashik district, Maharashtra, India", location: { latitude: 19.9375, longitude: 73.58186 },
         distancesFromOrigins: { cbs: { distanceKm: 20, durationMinutes: 35 }, airport: { distanceKm: 40, durationMinutes: 60 }, railwayStation: { distanceKm: 30, durationMinutes: 45 } },
         bestTimeToVisit: "October to February; monsoon for experienced trekkers", bestTimeToVisitReason: "Post-monsoon and winter weather is generally more comfortable. Monsoon trails can be slippery and require extra caution.", entryFee: "Verify local entry/parking rules", images: ["/images/anjaneri-hills.jpg"], googlePlaceId: "", featured: true
     },
@@ -225,7 +231,8 @@ const places = [
         name: "Tapovan", slug: "tapovan", category: "Religious",
         description: "A religious and riverside area in Panchavati connected with local Ramayana traditions and several shrines.",
         shortDescription: "Riverside pilgrimage area in Panchavati",
-        address: "Tapovan, Panchavati, Nashik, Maharashtra, India", location: { latitude: 20.013, longitude: 73.8 },
+        // Pin updated (was { latitude: 20.013, longitude: 73.8 }): Bhakti Bharat 19.999883, 73.815243 (Godavari-Kapila confluence); a second Tapovan temple listed at 20.0017, 73.8113.
+        address: "Tapovan, Panchavati, Nashik, Maharashtra, India", location: { latitude: 19.99988, longitude: 73.81524 },
         distancesFromOrigins: { cbs: { distanceKm: 4.5, durationMinutes: 18 }, airport: { distanceKm: 24, durationMinutes: 40 }, railwayStation: { distanceKm: 10, durationMinutes: 25 } },
         bestTimeToVisit: "October to March", bestTimeToVisitReason: "The cooler season is generally comfortable for exploring the area. Follow local guidance around riverbanks.", entryFee: "Generally free; individual sites may differ", images: ["/images/tapovan.jpg"], googlePlaceId: "", featured: false
     },
@@ -249,8 +256,9 @@ const places = [
         name: "Dehergad Fort", slug: "dehergad-fort", category: "Historical",
         description: "A lesser-known hill fort in the Nashik region that appeals to trekkers interested in local history and rugged landscapes.",
         shortDescription: "Offbeat fort trek near Nashik",
+        // Distance changed (was railwayStation: { distanceKm: 12.2, durationMinutes: 30 }): Estimate: 1.3x the straight-line distance (the stored figure was shorter than the straight line, which is impossible); minutes at this place's own average speed. Replace with a Google Maps figure if you have one.
         address: "Dehergad Fort, Nashik district, Maharashtra, India", location: { latitude: 20.1271933, longitude: 73.7404972 },
-        distancesFromOrigins: { cbs: { distanceKm: 15, durationMinutes: 25 }, airport: { distanceKm: 30, durationMinutes: 50 }, railwayStation: { distanceKm: 12.2, durationMinutes: 30 } },
+        distancesFromOrigins: { cbs: { distanceKm: 15, durationMinutes: 25 }, airport: { distanceKm: 30, durationMinutes: 50 }, railwayStation: { distanceKm: 30, durationMinutes: 50 } },
         bestTimeToVisit: "October to February", bestTimeToVisitReason: "Drier weather is generally better for hiking. Confirm the trailhead and local access conditions before departure.", entryFee: "Verify locally", images: ["/images/dehergad-fort.jpg"], googlePlaceId: "", featured: false
     },
     {
