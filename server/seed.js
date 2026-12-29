@@ -265,8 +265,8 @@ const places = [
         name: "Kumaramangalam Artillery Museum", slug: "kumar-mangalam-artillery-museum", category: "Historical",
         description: "A military museum in the Deolali area displaying artillery history and equipment. Visitor access may be subject to security and current rules.",
         shortDescription: "Military history museum in Deolali",
-        address: "Kumaramangalam Artillery Museum, Artillery Centre, Deolali, Nashik, Maharashtra, India", location: { latitude: 19.9437714, longitude: 73.8041937 },
-        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 30, durationMinutes: 45 }, railwayStation: { distanceKm: 2.3, durationMinutes: 10 } },
+        address: "Kumaramangalam Artillery Museum, Artillery Centre, Deolali, Nashik, Maharashtra, India", location: { latitude: 19.943948, longitude: 73.808968 },
+        distancesFromOrigins: { cbs: { distanceKm: 12, durationMinutes: 25 }, airport: { distanceKm: 30, durationMinutes: 45 }, railwayStation: { distanceKm: 4.5, durationMinutes: 10 } },
         bestTimeToVisit: "Year-round, subject to access", bestTimeToVisitReason: "Check public visiting hours, identification requirements, and access permission before travelling.", entryFee: "Confirm public access and fees before visiting", images: ["/images/kumar-mangalam-artillery-museum.jpg"], googlePlaceId: "", featured: false
     }
 ];
